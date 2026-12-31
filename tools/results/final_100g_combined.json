@@ -1,0 +1,31 @@
+{
+  "a": "v1",
+  "b": "v2.2-500k",
+  "games": 100,
+  "a_wins": 26,
+  "draws": 10,
+  "b_wins": 64,
+  "a_score": 0.31,
+  "b_score": 0.69,
+  "a_score_percent": 31.0,
+  "elo_a_minus_b": -139.0,
+  "elo_ci95": [
+    -215.5,
+    -73.6
+  ],
+  "forfeits": 0,
+  "sources": [
+    "final_100g_part1.csv",
+    "final_100g_part2.csv",
+    "final_100g_part3.csv",
+    "final_100g_part4.csv"
+  ],
+  "a_as_white": {
+    "games": 52,
+    "score": 13.5
+  },
+  "a_as_black": {
+    "games": 48,
+    "score": 17.5
+  }
+}

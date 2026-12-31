@@ -1,0 +1,37 @@
+{
+  "a": "v22-100.88M",
+  "b": "v22-57.77M",
+  "games": 100,
+  "a_wins": 48,
+  "draws": 13,
+  "b_wins": 39,
+  "a_score": 0.545,
+  "b_score": 0.45499999999999996,
+  "a_score_percent": 54.5,
+  "elo_a_minus_b": 31.4,
+  "elo_ci95": [
+    -32.4,
+    97.3
+  ],
+  "forfeits": 0,
+  "sources": [
+    "v22_100m_vs_57m_100g_250ms_parallel_part1.csv",
+    "v22_100m_vs_57m_100g_250ms_parallel_part10.csv",
+    "v22_100m_vs_57m_100g_250ms_parallel_part2.csv",
+    "v22_100m_vs_57m_100g_250ms_parallel_part3.csv",
+    "v22_100m_vs_57m_100g_250ms_parallel_part4.csv",
+    "v22_100m_vs_57m_100g_250ms_parallel_part5.csv",
+    "v22_100m_vs_57m_100g_250ms_parallel_part6.csv",
+    "v22_100m_vs_57m_100g_250ms_parallel_part7.csv",
+    "v22_100m_vs_57m_100g_250ms_parallel_part8.csv",
+    "v22_100m_vs_57m_100g_250ms_parallel_part9.csv"
+  ],
+  "a_as_white": {
+    "games": 50,
+    "score": 34.5
+  },
+  "a_as_black": {
+    "games": 50,
+    "score": 20.0
+  }
+}

@@ -1,0 +1,27 @@
+======================== MATCH SUMMARY ========================
+Status: COMPLETE | games: 25/25 | elapsed: 237.9s | exit code: 0
+A = v1 | UCI id: BlankSlate | process starts: 1 | cwd: C:\Users\USER\Downloads\chessbotv2.2
+    cmd: C:/Users/USER/Downloads/chessbot/engine.exe uci C:/Users/USER/Downloads/chessbot/runs/latest.bin
+B = v2.2-500k | UCI id: ChessbotV2.2 | process starts: 1 | cwd: C:\Users\USER\Downloads\chessbotv2.2
+    cmd: C:/Users/USER/Downloads/chessbotv2.2/engine.exe uci C:/Users/USER/Downloads/chessbotv2.2/runs/final.bin
+Settings: movetime=100ms | opening_plies=8 | seed=4027 | max_plies=400 | timeout_grace=5.0s | startup_timeout=60.0s
+
+Games: 25 | A wins: 5 | Draws: 2 | B wins: 18
+A score: 6/25 = 24.0% | B score: 19/25 = 76.0%
+Elo difference (A - B): -200.2  (95% CI -427.2 .. -69.5)
+  method: normal approximation from sample variance of per-game scores
+A score 95% CI: 7.9% .. 40.1%
+A as White: 3W 2D 8L, 4/13 (30.8%) | A as Black: 2W 0D 10L, 2/12 (16.7%)
+Terminations: checkmate=23, insufficient_material=1, threefold_repetition=1
+Forfeits (counted as losses): A=0, B=0
+Latency of successful moves (wall clock, ms):
+  A v1: n=1330, mean=89.9, median=90.8, p95=91.0, max=91.6
+  B v2.2-500k: n=1335, mean=88.1, median=91.0, p95=91.6, max=92.7
+
+Files:
+  pgn: C:\Users\USER\Downloads\chessbotv2.2\tools\results\final_100g_part4.pgn
+  csv: C:\Users\USER\Downloads\chessbotv2.2\tools\results\final_100g_part4.csv
+  summary_json: C:\Users\USER\Downloads\chessbotv2.2\tools\results\final_100g_part4.summary.json
+  summary_txt: C:\Users\USER\Downloads\chessbotv2.2\tools\results\final_100g_part4.summary.txt
+  moves: C:\Users\USER\Downloads\chessbotv2.2\tools\results\final_100g_part4.moves.csv
+Note: Elo/CI are approximate; forfeits count as losses; claimable draws are adjudicated. See the JSON summary for exact conventions.

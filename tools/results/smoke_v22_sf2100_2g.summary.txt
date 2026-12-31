@@ -1,0 +1,26 @@
+======================== MATCH SUMMARY ========================
+Status: COMPLETE | games: 2/2 | elapsed: 8.1s | exit code: 0
+A = v2.2 | UCI id: ChessbotV2.2 | process starts: 1 | cwd: C:\Users\USER\Downloads\chessbotv2.2
+    cmd: C:/Users/USER/Downloads/chessbotv2.2/engine.exe uci runs/final.bin
+B = Stockfish-2100 | UCI id: Stockfish 19 | process starts: 1 | cwd: C:\Users\USER\Downloads\stockfish-windows-x86-64-universal\stockfish
+    cmd: C:/Users/USER/Downloads/stockfish-windows-x86-64-universal/stockfish/stockfish-windows-x86-64-universal.exe
+Settings: movetime=100ms | opening_plies=8 | seed=42 | max_plies=400 | timeout_grace=5.0s | startup_timeout=60.0s
+
+Games: 2 | A wins: 1 | Draws: 0 | B wins: 1
+A score: 1/2 = 50.0% | B score: 1/2 = 50.0%
+Elo difference (A - B): 0.0  (95% CI -inf .. +inf)
+  method: normal approximation from sample variance of per-game scores
+A score 95% CI: 0.0% .. 100.0%
+A as White: 1W 0D 0L, 1/1 (100.0%) | A as Black: 0W 0D 1L, 0/1 (0.0%)
+Terminations: checkmate=2
+Forfeits (counted as losses): A=0, B=0
+Latency of successful moves (wall clock, ms):
+  A v2.2: n=42, mean=88.9, median=91.1, p95=91.7, max=91.9
+  B Stockfish-2100: n=42, mean=98.1, median=100.3, p95=101.0, max=101.0
+
+Files:
+  pgn: C:\Users\USER\Downloads\chessbotv2.2\tools\results\smoke_v22_sf2100_2g.pgn
+  csv: C:\Users\USER\Downloads\chessbotv2.2\tools\results\smoke_v22_sf2100_2g.csv
+  summary_json: C:\Users\USER\Downloads\chessbotv2.2\tools\results\smoke_v22_sf2100_2g.summary.json
+  summary_txt: C:\Users\USER\Downloads\chessbotv2.2\tools\results\smoke_v22_sf2100_2g.summary.txt
+Note: Elo/CI are approximate; forfeits count as losses; claimable draws are adjudicated. See the JSON summary for exact conventions.
